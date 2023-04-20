@@ -13,6 +13,8 @@
 
 [GalaxyCodr](https://galaxycodr.com/sk/prihlasit)
 
+[Didakta](http://www.didakta.cz/)
+
 ## programming
 
 [Scratch](https://scratch.mit.edu/)
