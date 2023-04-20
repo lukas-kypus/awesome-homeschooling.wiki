@@ -2,6 +2,7 @@
 
 ## math
 [GeoGebra](https://www.geogebra.org/)
+[Didakticka prostredi](https://blog.h-mat.cz/didakticka-prostredi)
 
 ## czech language
 
