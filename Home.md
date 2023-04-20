@@ -11,6 +11,8 @@
 ## games
 [RoboMise](https://robomise.cz/)
 
+[GalaxyCodr](https://galaxycodr.com/sk/prihlasit)
+
 ## programming
 
 [Scratch](https://scratch.mit.edu/)
@@ -24,4 +26,7 @@ CODING FOR KIDS. Write code. Catch bananas. Save the world. CodeMonkey is online
 
 ## Various
 [CollBoard](https://collboard.com/)
+
+## security
+[e-bezpeci](https://www.e-bezpeci.cz/)
 
