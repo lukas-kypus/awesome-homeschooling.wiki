@@ -13,6 +13,10 @@
 
 [Math Planet](https://www.mathplanet.com/)
 
+[Khan Academy Math](https://www.khanacademy.org/math)
+
+[Prodigy Game - Math](https://www.prodigygame.com/main-en/)
+
 ## czech language
 
 
