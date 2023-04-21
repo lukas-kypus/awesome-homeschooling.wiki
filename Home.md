@@ -57,6 +57,8 @@ CODING FOR KIDS. Write code. Catch bananas. Save the world. CodeMonkey is online
 ## Various
 [CollBoard](https://collboard.com/)
 
+[SchoolYourself](https://schoolyourself.org/)
+
 ## security
 [e-bezpeci](https://www.e-bezpeci.cz/)
 
