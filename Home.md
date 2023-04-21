@@ -28,6 +28,12 @@ With ScratchJr, young children (ages 5-7) can program their own interactive stor
 [CodeMonkey](https://www.codemonkey.com/)
 CODING FOR KIDS. Write code. Catch bananas. Save the world. CodeMonkey is online platform that teaches kids real coding languages like CoffeeScript and Python.
 
+[Makecode for hardware](https://makecode.microbit.org/)
+
+[StenCyl](http://www.stencyl.com/)
+
+
+
 
 
 
