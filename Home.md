@@ -9,6 +9,10 @@
 
 [Math is Fun](https://www.mathsisfun.com/)
 
+[Math Games](https://www.mathgames.com/)
+
+[Math Planet](https://www.mathplanet.com/)
+
 ## czech language
 
 
