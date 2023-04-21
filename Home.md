@@ -36,7 +36,7 @@ CODING FOR KIDS. Write code. Catch bananas. Save the world. CodeMonkey is online
 
 [Kodu GameLab](https://www.kodugamelab.com/)
 
-
+[Czechitas](https://www.czechitas.cz/tema/deti-do-15-let)
 
 
 ## Various
