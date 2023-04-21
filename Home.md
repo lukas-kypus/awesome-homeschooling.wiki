@@ -7,6 +7,8 @@
 
 [Mathigon](https://mathigon.org/)
 
+[Math is Fun](https://www.mathsisfun.com/)
+
 ## czech language
 
 
