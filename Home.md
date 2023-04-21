@@ -1,5 +1,7 @@
 # Welcome to the awesome homeschooling list!
 
+Note: There are some applications which have only Czech language capability.
+
 ## math
 [GeoGebra](https://www.geogebra.org/)
 
