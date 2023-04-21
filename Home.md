@@ -19,6 +19,8 @@
 
 [Online Learning Math games](https://www.onlinemathlearning.com/math-games.html)
 
+[Matemag](https://matemag.cz/)
+
 ## czech language
 
 
