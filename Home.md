@@ -15,6 +15,8 @@
 
 [Didakta](http://www.didakta.cz/)
 
+[Expedice Roboti AI](https://expedice.roboti.gg/)
+
 ## programming
 
 [Scratch](https://scratch.mit.edu/)
