@@ -38,6 +38,21 @@ CODING FOR KIDS. Write code. Catch bananas. Save the world. CodeMonkey is online
 
 [Czechitas](https://www.czechitas.cz/tema/deti-do-15-let)
 
+[Lego Coding](https://www.lego.com/en-us/categories/coding-for-kids)
+
+[Code Combat](https://codecombat.com/)
+
+[Code Academy](https://www.codecademy.com/)
+
+[Alice stories](https://www.alice.org/)
+
+[Make Block](https://www.makeblock.com/pages/software)
+
+[Mblock](https://mblock.makeblock.com/en-us/download/#Introduction)
+
+
+
+
 
 ## Various
 [CollBoard](https://collboard.com/)
